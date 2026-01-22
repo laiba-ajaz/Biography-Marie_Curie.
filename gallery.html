@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+
+     <!-- NAVBAR -->
+
+
+     <nav class="navbar">
+    <div class="logo"><i class="fa-solid fa-atom"></i> Marie Curie</div>
+    
+    <button class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </button>
+    
+    <div class="nav-links" id="nav-links">
+      <a href="index.html">Biography</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="summary.html">Summary</a>
+   
+    
+    <div class="nav-icons">
+     <a href="https://youtu.be/w6JFRi0Qm_s" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/share/v/1B88xxEQG4/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/reel/DJnoKepRKJF/?igsh=MXNoMzh4eDc1cDd0cg==" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+     </div>
+  </nav>
+  
+   <!-- second navbar -->
+    
+    <div class="controls">
+        <div class="filter-controls">
+            <button class="filter-btn active" data-filter="all">All Images</button>
+            <button class="filter-btn" data-filter="early">Early Life</button>
+            <button class="filter-btn" data-filter="paris">Paris Years</button>
+            <button class="filter-btn" data-filter="research">Research</button>
+            <button class="filter-btn" data-filter="nobel">Nobel Prizes</button>
+            <button class="filter-btn" data-filter="war">World War I</button>
+            <button class="filter-btn" data-filter="legacy">Legacy</button>
+        </div>
+        
+       
+    </div>
+    
+   <!-- gallery section -->
+    
+    <div class="gallery-container">
+        <div class="gallery-grid">
+            <!-- Early Life -->
+            <div class="gallery-item" data-category="early" data-year="1867">
+                <img src="images/birth place.jpg" alt="Young Maria Skłodowska" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Young Maria Skłodowska</h3>
+                    <p class="gallery-year">1867 - Warsaw, Poland</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="early" data-year="1883">
+                <img src="images/marie as student.webp" alt="Maria as a student" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Maria as a Student</h3>
+                    <p class="gallery-year">1883 - Student in Warsaw</p>
+                </div>
+            </div>
+            
+            <!-- Paris Years -->
+            <div class="gallery-item" data-category="paris" data-year="1891">
+                <img src="images/paris university.webp" alt="Marie in Paris" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Arrival in Paris</h3>
+                    <p class="gallery-year">1891 - University of Paris</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="paris" data-year="1895">
+                <img src="images/pierre and  marie.webp" alt="Marie and Pierre Curie" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Marie and Pierre Curie</h3>
+                    <p class="gallery-year">1895 - Wedding Day</p>
+                </div>
+            </div>
+            
+            <!-- Research -->
+            <div class="gallery-item" data-category="research" data-year="1898">
+                <img src="images/curie labortary.webp" alt="Curie laboratory" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Curie Laboratory</h3>
+                    <p class="gallery-year">1898 - Pitchblende Research</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="research" data-year="1902">
+                <img src="images/radium sample.webp" alt="Radium Sample" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">First Radium Sample</h3>
+                    <p class="gallery-year">1902 - Radium Chloride</p>
+                </div>
+            </div>
+            
+            <!-- Nobel Prizes -->
+            <div class="gallery-item" data-category="nobel" data-year="1903">
+                <img src="images/first noble prize.jpg" alt="First Nobel Prize" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">First Nobel Prize</h3>
+                    <p class="gallery-year">1903 - Physics Prize</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nobel" data-year="1911">
+                <img src="images/second noble prize.jpg" alt="Second Nobel Prize" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Second Nobel Prize</h3>
+                    <p class="gallery-year">1911 - Chemistry Prize</p>
+                </div>
+            </div>
+            
+            <!-- World War I -->
+            <div class="gallery-item" data-category="war" data-year="1914">
+                <img src="images/x-ray vann.webp" alt="Mobile X-ray Unit" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Mobile X-ray Units</h3>
+                    <p class="gallery-year">1914-1918 - "Petites Curies"</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="war" data-year="1916">
+                <img src="images/hospital training.webp" alt="Marie in Hospital" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Training Technicians</h3>
+                    <p class="gallery-year">1916 - Field Hospital</p>
+                </div>
+            </div>
+            
+            <!-- Legacy -->
+            <div class="gallery-item" data-category="legacy" data-year="1919">
+                <img src="images/radium institute.jpg" alt="Radium Institute" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Radium Institute</h3>
+                    <p class="gallery-year">1919 - Institut du Radium</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="legacy" data-year="1921">
+                <img src="images/visit to america.jpg" alt="Marie in America" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Visit to America</h3>
+                    <p class="gallery-year">1921 - Radium Gift</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="legacy" data-year="1927">
+                <img src="images/marie with her daughter.webp" alt="Irène Joliot-Curie" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Mother and Daughter</h3>
+                    <p class="gallery-year">1927 - Irène Joliot-Curie</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="legacy" data-year="1934">
+                <img src="images/resting place.webp" alt="Marie Curie's Tomb" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Final Resting Place</h3>
+                    <p class="gallery-year">1934 - Panthéon</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- timeline -->
+
+    <section class="timeline-section">
+        <h2 class="timeline-title">Marie Curie's Life Timeline</h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-year">1867</div>
+                <div class="timeline-event">Born Maria Skłodowska in Warsaw, Poland</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1891</div>
+                <div class="timeline-event">Moved to Paris to study at Sorbonne</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1895</div>
+                <div class="timeline-event">Married Pierre Curie</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1898</div>
+                <div class="timeline-event">Discovered polonium and radium</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1903</div>
+                <div class="timeline-event">First Nobel Prize in Physics</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1906</div>
+                <div class="timeline-event">Pierre Curie died in accident</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1911</div>
+                <div class="timeline-event">Second Nobel Prize in Chemistry</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1914-1918</div>
+                <div class="timeline-event">Developed mobile X-ray units</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1919</div>
+                <div class="timeline-event">Founded Radium Institute</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1934</div>
+                <div class="timeline-event">Died from radiation exposure</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+     
+  <footer class="footer">
+    <div class="footer-content">
+      <h2>Marie Curie</h2>
+      <p>Pioneering physicist and chemist who discovered polonium and radium and won two Nobel Prizes.</p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/posts/dimitrios-a-karras-39a89826_curielegacy-womenofscience-activity-7340057060002136065-52RZ?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAFpu2NUB4Fb7qg-CJE3mODAEdSq68qU2JQg&utm_campaign=copy_link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://flask.palletsprojects.com/" target="_blank"><i class="fas fa-flask"></i></a>
+        <a href="https://youtu.be/w6JFRi0Qm_s" target="_blank"><i class="fab fa-youtube"></i></a>
+      </div>
+
+      <p class="copyright">© 2025 Marie Curie Tribute. All rights reserved.</p>
+    </div>
+  </footer>
+
+  </body>
+    
+    <!-- LightGallery Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/lightgallery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lg-zoom@1.6.0/lg-zoom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lg-thumbnail@1.4.0/lg-thumbnail.min.js"></script>
+    
+   
+  
+    
+   <script>
+  
+
+</script>
+<script src="js/gallery.js"></script>
+
+</html>

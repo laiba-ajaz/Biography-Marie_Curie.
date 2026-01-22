@@ -1,0 +1,462 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+ /* ================= Navbar ================= */
+
+ 
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    height: 70px;
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color:hsl(3, 86%, 83%);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  
+  
+}
+
+
+.nav-links a {
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 4px 0;
+    transition: all 0.3s ease;
+    
+}
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color:hsl(3, 86%, 83%);
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+   color:hsl(3, 86%, 83%);
+}
+
+.nav-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+  margin-left: 17rem;
+}
+.nav-icons a{
+    color: white;
+}
+.nav-icons a:hover{
+    color:hsl(3, 86%, 83%);
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+
+/* Responsive */
+/* ... keep your other styles ... */
+
+
+
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background-color: #333;
+    padding: 1rem 0;
+    display: none;
+    align-items: center; 
+  }
+ 
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-icons {
+    display: flex;
+    margin-left: 0px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+
+
+
+
+/* achievement section */
+
+ .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .page-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 2rem 0;
+  }
+
+  .page-header h1 {
+    font-size: 3rem;
+    color:black;
+    margin-bottom: 1rem;
+    margin-top: 5rem;
+  }
+
+  .page-header p {
+    font-size: 1.25rem;
+    color: rgb(148, 146, 146);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .timeline {
+    margin-bottom: 4rem;
+  }
+ 
+
+  
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 40px;
+    position: relative;
+    color: black;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 3px;
+    background-color: hsl(19, 34%, 40%);
+}
+
+
+  .timeline-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, hsl(19, 34%, 40%),hsl(20, 33%, 62%));
+    border-radius: 2px;
+  }
+
+  .timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+
+  .timeline-item:nth-child(odd) {
+    flex-direction: row;
+  }
+
+  .timeline-item:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .timeline-year {
+    background: black;
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 1.125rem;
+    position: relative;
+    z-index: 2;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  }
+
+  .timeline-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow:2px 3px 5px;
+    flex: 1;
+    margin: 0 2rem;
+    position: relative;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.5rem;
+    color: black;
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+
+  .timeline-content p {
+    color: black;
+    line-height: 1.6;
+  }
+
+  .achievements-grid {
+    margin-bottom: 4rem;
+    margin-top: 10rem;
+  }
+
+  
+
+  .achievements-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+  }
+
+  .achievement-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow:0 10px 15px -3px rgba(0, 0, 0, 0.1);;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  
+  .achievement-card:hover {
+    transform: translateY(-4px);
+    box-shadow:0 10px 15px -3px rgba(0, 0, 0, 0.1);;
+  }
+
+  .achievement-card.major {
+    grid-column: 1 / -1; 
+  justify-self: center; 
+  width: 100%; 
+  max-width: 800px;
+  background: linear-gradient(135deg, black, rgb(53, 52, 52));
+  color: white;
+  }
+
+  .achievement-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .achievement-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color:black;
+  }
+
+  .achievement-card.major h3 {
+    color: white;
+  }
+
+  .achievement-details p {
+    margin-bottom: 0.5rem;
+     font-size: 1.125rem; 
+  line-height: 1.4;
+  }
+
+  .achievement-details strong {
+    color: hsl(3, 86%, 83%);
+  }
+  
+
+  .impact {
+    background: #ffffff;
+    padding: 3rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    margin-top: 5rem;
+  }
+
+ 
+
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 50px;
+  }
+
+  .impact-item {
+    text-align: center;
+  }
+
+  .impact-item h3 {
+    font-size: 1.5rem;
+    color: black;
+    margin-bottom: 1rem;
+  }
+
+  .impact-item p {
+    color: black;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .page-header h1 {
+      font-size: 2.5rem;
+    }
+
+    .timeline-container::before {
+      left: 2rem;
+    }
+
+    .timeline-item {
+      flex-direction: column;
+      align-items: flex-start;
+      padding-left: 4rem;
+    }
+
+    .timeline-year {
+      position: absolute;
+      left: 0;
+      top: 0;
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+    }
+
+    .timeline-content {
+      margin: 1rem 0 0 0;
+      width: 100%;
+    }
+
+    .achievement-card.major {
+      grid-column: span 1;
+    }
+
+    .achievements-container {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ================= Footer ================= */
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+    background: linear-gradient(to top right, black, rgb(55, 55, 55));
+    color: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    flex-wrap: wrap;
+    text-align: center;
+    height: 300px;
+    margin-top: 70px;
+    width: 100%;
+}
+
+.footer-content {
+    max-width: 600px;
+}
+
+.footer-content h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.footer .social-icons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.footer .social-icons a {
+    color: white;
+    font-size: 1.4rem;
+    margin: 0 10px;
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 50%;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.footer .social-icons a:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.1);
+}
+
+.footer-content .copyright {
+    font-size: 0.875rem;
+    color: #e0e0e0;
+}
+
+@media (max-width: 600px) {
+    .footer {
+       
+        padding: 40px 15px;
+    }
+
+    .footer-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .footer .social-icons a {
+        font-size: 1.2rem;
+        padding: 8px;
+    }
+
+    .footer-content p {
+        font-size: 0.95rem;
+    }
+}
